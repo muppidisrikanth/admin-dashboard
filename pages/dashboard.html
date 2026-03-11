@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<h1>Executive Dashboard</h1>
+<p class="subtitle">Dashboard & Command Center - MVP</p>
+
+
+<!-- KEY METRICS -->
+
+<h3>Key Metrics (Today)</h3>
+
+<div class="grid4">
+
+<div class="card">
+<p>Total Orders</p>
+<h2>247</h2>
+</div>
+
+<div class="card">
+<p>Revenue Today</p>
+<h2>₹45,230</h2>
+</div>
+
+<div class="card">
+<p>Active Riders</p>
+<h2>32</h2>
+</div>
+
+<div class="card">
+<p>Active Hubs</p>
+<h2>5</h2>
+</div>
+
+</div>
+
+
+<!-- ORDER STATUS -->
+
+<h3>Orders by Status</h3>
+
+<div class="grid5">
+
+<div class="card">
+<p>Pending Pickup</p>
+<h2>23</h2>
+</div>
+
+<div class="card">
+<p>In Process</p>
+<h2>87</h2>
+</div>
+
+<div class="card">
+<p>Ready for Delivery</p>
+<h2>45</h2>
+</div>
+
+<div class="card">
+<p>Out for Delivery</p>
+<h2>34</h2>
+</div>
+
+<div class="card">
+<p>Completed</p>
+<h2>58</h2>
+</div>
+
+</div>
+
+
+<!-- ALERTS -->
+
+<h3>Alerts & Warnings</h3>
+
+<div class="alert red">
+<h4>SLA Breach</h4>
+<p>12 orders breached delivery SLA</p>
+<button>View Orders</button>
+</div>
+
+<div class="alert orange">
+<h4>Hub Overcapacity</h4>
+<p>Hub #3 (Indiranagar) at 95% capacity</p>
+<button>View Hub</button>
+</div>
+
+<div class="alert yellow">
+<h4>Open Complaints</h4>
+<p>8 complaints open for more than 24 hours</p>
+<button>View Complaints</button>
+</div>
+
+
+
+<!-- QUICK ACTIONS -->
+
+<h3>Quick Actions</h3>
+
+<div class="quick">
+
+<button>View All Orders</button>
+<button>View All Complaints</button>
+<button>View All Riders</button>
+<button>View All Hubs</button>
+
+</div>
+
+
+
+<!-- HUB TABLE -->
+
+<h3>Hub Load Status</h3>
+
+<table>
+
+<tr>
+<th>Hub Name</th>
+<th>Capacity</th>
+<th>Current Load</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>Hub #1 - Koramangala</td>
+<td>200 orders/day</td>
+<td>130 (65%)</td>
+<td class="green">GREEN</td>
+</tr>
+
+<tr>
+<td>Hub #2 - HSR Layout</td>
+<td>150 orders/day</td>
+<td>105 (70%)</td>
+<td class="yellowstatus">YELLOW</td>
+</tr>
+
+<tr>
+<td>Hub #3 - Indiranagar</td>
+<td>180 orders/day</td>
+<td>171 (95%)</td>
+<td class="redstatus">RED</td>
+</tr>
+
+</table>
+
+</div>
+<div class="future-plans">
+
+<p>// Phase 1: Live operations map, Financial health widgets, Trend comparisons (WoW)</p> <br>
+<p>// Phase 2: Heatmaps, Predictive alerts</p>
+
+</div>
+
+</body>
+</html>

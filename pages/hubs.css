@@ -1,0 +1,75 @@
+.hubs-table{
+width:100%;
+border-collapse:collapse;
+background:white;
+margin-top:10px;
+}
+.filters{
+    font-size: 26px;
+    display: flex;
+    gap: 20px;
+}
+
+.hubs-table th,
+.hubs-table td{
+border:1px solid #e5e7eb;
+padding:10px;
+font-size:25px;
+}
+
+.hubs-table th{
+background:#f3f4f6;
+
+}
+
+.progress{
+height:6px;
+background:#e5e7eb;
+border-radius:5px;
+margin-top:4px;
+}
+
+.progress-green{
+height:6px;
+background:#22c55e;
+border-radius:5px;
+}
+
+.progress-yellow{
+height:6px;
+background:#eab308;
+border-radius:5px;
+}
+
+.progress-red{
+height:6px;
+background:#ef4444;
+border-radius:5px;
+}
+
+.progress-gray{
+height:6px;
+background:#9ca3af;
+border-radius:5px;
+}
+
+.operational{
+background:#bbf7d0;
+padding:4px 8px;
+border-radius:4px;
+}
+
+.capacity{
+background:#fecaca;
+padding:4px 8px;
+border-radius:4px;
+}
+
+.closed{
+background:#e5e7eb;
+padding:4px 8px;
+border-radius:4px;
+}
+.note-box{
+    font-size: 22px;
+}

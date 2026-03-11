@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>promocodes</title>
+    <link rel="stylesheet" href="./promocodes.css">
+</head>
+<body>
+    <h1 class="page-title">Promo Codes</h1>
+<p class="subtext">Pricing & Promotions - MVP</p>
+
+<div class="top-action">
+<button class="primary-btn">Create Promo Code</button>
+</div>
+
+
+<!-- Filters -->
+
+<div class="filters-row">
+
+<div class="filter-box">
+<label>Filter: Status</label>
+<select>
+<option>All Status</option>
+<option>Active</option>
+<option>Expired</option>
+<option>Disabled</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Discount Type</label>
+<select>
+<option>All Types</option>
+<option>Percentage</option>
+<option>Flat Amount</option>
+</select>
+</div>
+
+</div>
+
+
+
+<h2 class="section-title">Promo Codes</h2>
+
+<table class="promo-table">
+
+<thead>
+<tr>
+<th>Promo Code</th>
+<th>Discount Type</th>
+<th>Discount Value</th>
+<th>Valid From</th>
+<th>Valid Until</th>
+<th>Usage Count</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+
+<tbody>
+
+<tr>
+<td>FIRST50</td>
+<td>Percentage</td>
+<td>50%</td>
+<td>2026-01-01</td>
+<td>2026-12-31</td>
+<td>234</td>
+<td><span class="status-active">Active</span></td>
+<td>
+<button>Edit</button>
+<button class="disable-btn">Disable</button>
+</td>
+</tr>
+
+<tr>
+<td>WEEKEND20</td>
+<td>Percentage</td>
+<td>20%</td>
+<td>2026-02-01</td>
+<td>2026-02-28</td>
+<td>89</td>
+<td><span class="status-active">Active</span></td>
+<td>
+<button>Edit</button>
+<button class="disable-btn">Disable</button>
+</td>
+</tr>
+
+<tr>
+<td>FLAT100</td>
+<td>Flat Amount</td>
+<td>₹100</td>
+<td>2026-02-15</td>
+<td>2026-03-15</td>
+<td>156</td>
+<td><span class="status-active">Active</span></td>
+<td>
+<button>Edit</button>
+<button class="disable-btn">Disable</button>
+</td>
+</tr>
+
+<tr>
+<td>NEWYEAR25</td>
+<td>Percentage</td>
+<td>25%</td>
+<td>2026-01-01</td>
+<td>2026-01-15</td>
+<td>423</td>
+<td><span class="status-expired">Expired</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>SUMMER15</td>
+<td>Percentage</td>
+<td>15%</td>
+<td>2025-12-01</td>
+<td>2025-12-31</td>
+<td>67</td>
+<td><span class="status-disabled">Disabled</span></td>
+<td><button>View</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+
+
+<!-- Promo Form -->
+
+<div class="promo-form">
+
+<h3>Create / Edit Promo Code</h3>
+
+<div class="form-grid">
+
+<div>
+<label>Promo Code</label>
+<input type="text" placeholder="SAVE20">
+</div>
+
+<div>
+<label>Discount Type</label>
+<select>
+<option>Percentage (%)</option>
+<option>Flat Amount</option>
+</select>
+</div>
+
+<div>
+<label>Discount Value</label>
+<input type="text">
+</div>
+
+<div>
+<label>Valid From</label>
+<input type="date">
+</div>
+
+<div>
+<label>Valid Until</label>
+<input type="date">
+</div>
+
+<div>
+<label>Minimum Order Value (Optional)</label>
+<input type="text" placeholder="500">
+</div>
+
+<div>
+<label>Maximum Discount (Optional)</label>
+<input type="text" placeholder="200">
+</div>
+
+</div>
+
+<div class="form-buttons">
+<button class="primary-btn">Create Promo Code</button>
+<button class="cancel-btn">Cancel</button>
+</div>
+
+</div>
+</body>
+</html>

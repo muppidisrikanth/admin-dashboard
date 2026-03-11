@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders</title>
+    <link rel="stylesheet" href="../pages/orders.css">
+</head>
+<body>
+    <h1>SCREEN: All Orders List</h1>
+<p class="subtext">Order Management - MVP</p>
+
+<!-- FILTERS -->
+
+<div class="filters">
+
+<div class="filter-box">
+<label>Filter: Status</label>
+<select>
+<option>All Status</option>
+<option>Pending Pickup</option>
+<option>In Process</option>
+<option>Out for Delivery</option>
+<option>Completed</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Service Type</label>
+<select>
+<option>All Services</option>
+<option>Ironing</option>
+<option>Washing</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Hub</label>
+<select>
+<option>All Hubs</option>
+<option>Hub 1</option>
+<option>Hub 2</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Date</label>
+<input type="date">
+</div>
+
+<div class="filter-box">
+<label>Filter: SLA Status</label>
+<select>
+<option>All</option>
+<option>On Track</option>
+<option>Breached</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Search: Order ID / Customer</label>
+<input type="text" placeholder="Search...">
+</div>
+
+</div>
+
+
+<h3>Table: Orders</h3>
+
+<table class="orders-table">
+
+<thead>
+
+<tr>
+<th>Order ID</th>
+<th>Customer</th>
+<th>Service Type</th>
+<th>Status</th>
+<th>Pickup Time</th>
+<th>Delivery Time</th>
+<th>Amount</th>
+<th>Payment</th>
+<th>SLA</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+
+<tbody>
+
+<tr>
+<td>ORD-8501</td>
+<td>Rahul Verma</td>
+<td>Ironing - Express</td>
+<td><span class="status-blue">In Process</span></td>
+<td>2026-02-20 09:30</td>
+<td>2026-02-20 18:00</td>
+<td>₹420</td>
+<td><span class="paid">Paid</span></td>
+<td><span class="ontrack">On Track</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>ORD-8500</td>
+<td>Anita Desai</td>
+<td>Ironing - Standard</td>
+<td><span class="status-yellow">Pending Pickup</span></td>
+<td>2026-02-20 14:00</td>
+<td>2026-02-21 20:00</td>
+<td>₹280</td>
+<td><span class="pending">Pending</span></td>
+<td><span class="ontrack">On Track</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>ORD-8499</td>
+<td>Suresh Menon</td>
+<td>Ironing - Express</td>
+<td><span class="status-orange">Out for Delivery</span></td>
+<td>2026-02-19 16:00</td>
+<td>2026-02-20 10:00</td>
+<td>₹560</td>
+<td><span class="paid">Paid</span></td>
+<td><span class="breach">Breached</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>ORD-8498</td>
+<td>Kavita Iyer</td>
+<td>Ironing - Standard</td>
+<td><span class="status-purple">Ready for Delivery</span></td>
+<td>2026-02-19 11:00</td>
+<td>2026-02-20 20:00</td>
+<td>₹320</td>
+<td><span class="paid">Paid</span></td>
+<td><span class="ontrack">On Track</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>ORD-8497</td>
+<td>Deepak Singh</td>
+<td>Washing - Standard</td>
+<td><span class="status-green">Completed</span></td>
+<td>2026-02-18 10:00</td>
+<td>2026-02-19 18:00</td>
+<td>₹450</td>
+<td><span class="paid">Paid</span></td>
+<td><span class="ontrack">On Track</span></td>
+<td><button>View</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+
+<!-- PAGINATION -->
+
+<div class="pagination">
+
+<p>Showing 1-50 of 247 orders</p>
+
+<div class="page-buttons">
+
+<button>Previous</button>
+<button class="active-page">1</button>
+<button>2</button>
+<button>3</button>
+<button>4</button>
+<button>5</button>
+<button>Next</button>
+
+</div>
+
+</div>
+
+
+<!-- NOTES -->
+
+<div class="note-box">
+
+<p>// Phase 1: SLA breach dashboard, Auto-compensation rules, Root cause tagging</p>
+<p>// Phase 2: Funnel analytics, Conversion analysis</p>
+
+</div>
+</body>
+</html>

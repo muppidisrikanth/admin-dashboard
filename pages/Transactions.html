@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transactions</title>
+    <link rel="stylesheet" href="./Transactions.css">
+</head>
+<body>
+    <h1 class="page-title">Transactions List</h1>
+<p class="subtext">Financial Management - MVP</p>
+
+
+<!-- Filters -->
+
+<div class="filters-row">
+
+<div class="filter-box">
+<label>Filter: Payment Method</label>
+<select>
+<option>All Methods</option>
+<option>UPI</option>
+<option>Card</option>
+<option>Cash</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Status</label>
+<select>
+<option>All Status</option>
+<option>Success</option>
+<option>Pending</option>
+<option>Refunded</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Date</label>
+<input type="date">
+</div>
+
+<div class="filter-box search-box">
+<label>Search: Transaction ID / Order ID</label>
+<input type="text" placeholder="Search...">
+</div>
+
+</div>
+
+
+
+<h3 class="section-title">Table: Transactions</h3>
+
+
+<table class="transactions-table">
+
+<thead>
+<tr>
+<th>Transaction ID</th>
+<th>Order ID</th>
+<th>Customer</th>
+<th>Amount</th>
+<th>Payment Method</th>
+<th>Status</th>
+<th>Date & Time</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+
+<tbody>
+
+<tr>
+<td>TXN-8501234</td>
+<td>ORD-8501</td>
+<td>Rahul Verma</td>
+<td>₹420</td>
+<td>UPI</td>
+<td><span class="status-success">Success</span></td>
+<td>2026-02-20 08:16</td>
+<td><button>Details</button></td>
+</tr>
+
+<tr>
+<td>TXN-8500987</td>
+<td>ORD-8500</td>
+<td>Anita Desai</td>
+<td>₹280</td>
+<td>Cash</td>
+<td><span class="status-pending">Pending</span></td>
+<td>2026-02-20 09:45</td>
+<td><button>Details</button></td>
+</tr>
+
+<tr>
+<td>TXN-8499654</td>
+<td>ORD-8499</td>
+<td>Suresh Menon</td>
+<td>₹560</td>
+<td>Credit Card</td>
+<td><span class="status-success">Success</span></td>
+<td>2026-02-19 15:20</td>
+<td><button>Details</button></td>
+</tr>
+
+<tr>
+<td>TXN-8401321</td>
+<td>ORD-8401</td>
+<td>Rahul Verma</td>
+<td>₹350</td>
+<td>UPI</td>
+<td><span class="status-refund">Refunded</span></td>
+<td>2026-02-18 11:30</td>
+<td><button>Details</button></td>
+</tr>
+
+<tr>
+<td>TXN-8498445</td>
+<td>ORD-8498</td>
+<td>Kavita Iyer</td>
+<td>₹320</td>
+<td>UPI</td>
+<td><span class="status-success">Success</span></td>
+<td>2026-02-19 10:05</td>
+<td><button>Details</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+
+
+<!-- Manual Reconciliation -->
+
+<div class="reconcile-box">
+
+<h3>Manual Reconciliation Support</h3>
+
+<div class="reconcile-filters">
+
+<input type="date">
+<input type="date">
+
+<select>
+<option>All Gateways</option>
+<option>Razorpay</option>
+<option>Stripe</option>
+</select>
+
+</div>
+
+<div class="reconcile-buttons">
+
+<button class="primary-btn">Generate Reconciliation Report</button>
+<button>Export to CSV</button>
+
+</div>
+
+</div>
+
+
+
+<!-- Pagination -->
+
+<div class="pagination">
+
+<p>Showing 1-50 of 1,847 transactions</p>
+
+<div class="page-buttons">
+<button>Previous</button>
+<button class="active-page">1</button>
+<button>2</button>
+<button>3</button>
+<button>Next</button>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Reports.css">
+</head>
+<body>
+    <h1 class="page-title">Analytics & Reporting</h1>
+<p class="subtext">Analytics & Insights - MVP</p>
+
+
+<!-- Generate Report -->
+
+<h2 class="section-title">Generate Report</h2>
+
+<div class="report-controls">
+
+<div>
+<label>Select Report Type</label>
+<select>
+<option>Daily Operations Report</option>
+<option>Weekly Report</option>
+<option>Monthly Report</option>
+</select>
+</div>
+
+<div>
+<label>Select Date Range</label>
+<input type="date">
+<input type="date">
+</div>
+
+<div class="report-buttons">
+<button class="primary-btn">Generate Report</button>
+<button>Export to CSV</button>
+</div>
+
+</div>
+
+
+
+<!-- Summary -->
+
+<h2 class="section-title">Today's Summary</h2>
+
+<div class="summary-cards">
+
+<div class="summary-card">
+<p>Total Orders</p>
+<h2>247</h2>
+</div>
+
+<div class="summary-card">
+<p>Completed Orders</p>
+<h2>198</h2>
+</div>
+
+<div class="summary-card">
+<p>Cancelled Orders</p>
+<h2>5</h2>
+</div>
+
+<div class="summary-card">
+<p>New Customers</p>
+<h2>44</h2>
+</div>
+
+</div>
+
+
+
+<!-- Revenue -->
+
+<h2 class="section-title">Revenue</h2>
+
+<table class="report-table">
+
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+
+<tr>
+<td>Gross Revenue</td>
+<td>₹45,230</td>
+</tr>
+
+<tr>
+<td>Refunds</td>
+<td class="red">₹1,450</td>
+</tr>
+
+<tr>
+<td>Net Revenue</td>
+<td class="green">₹43,780</td>
+</tr>
+
+</table>
+
+
+
+<!-- Orders by Service -->
+
+<h2 class="section-title">Orders by Service Type</h2>
+
+<table class="report-table">
+
+<tr>
+<th>Service Type</th>
+<th>Orders</th>
+<th>Revenue</th>
+</tr>
+
+<tr>
+<td>Ironing - Standard</td>
+<td>145</td>
+<td>₹24,450</td>
+</tr>
+
+<tr>
+<td>Ironing - Express</td>
+<td>47</td>
+<td>₹13,240</td>
+</tr>
+
+<tr>
+<td>Washing - Standard</td>
+<td>15</td>
+<td>₹2,560</td>
+</tr>
+
+</table>
+
+
+
+<!-- Hub Performance -->
+
+<h2 class="section-title">Hub Performance</h2>
+
+<table class="report-table">
+
+<tr>
+<th>Hub</th>
+<th>Orders Processed</th>
+<th>Completed</th>
+<th>QC Pass Rate</th>
+</tr>
+
+<tr>
+<td>Hub #1 - Koramangala</td>
+<td>96</td>
+<td>87</td>
+<td>92%</td>
+</tr>
+
+<tr>
+<td>Hub #2 - HSR Layout</td>
+<td>76</td>
+<td>68</td>
+<td>89%</td>
+</tr>
+
+<tr>
+<td>Hub #3 - Indiranagar</td>
+<td>72</td>
+<td>64</td>
+<td>88%</td>
+</tr>
+
+</table>
+
+
+
+<!-- Rider Activity -->
+
+<h2 class="section-title">Rider Activity</h2>
+
+<div class="summary-cards">
+
+<div class="summary-card">
+<p>Active Riders</p>
+<h2>32</h2>
+</div>
+
+<div class="summary-card">
+<p>Total Deliveries</p>
+<h2>198</h2>
+</div>
+
+<div class="summary-card">
+<p>Avg Delivery Time</p>
+<h2>24 min</h2>
+</div>
+
+</div>
+
+
+
+<!-- Weekly Revenue -->
+
+<h2 class="section-title">Weekly Revenue Report</h2>
+
+<table class="report-table">
+
+<tr>
+<th>Date</th>
+<th>Orders</th>
+<th>Gross Revenue</th>
+<th>Refunds</th>
+<th>Net Revenue</th>
+</tr>
+
+<tr>
+<td>Feb 20, 2026</td>
+<td>247</td>
+<td>₹45,230</td>
+<td class="red">₹1,450</td>
+<td>₹43,780</td>
+</tr>
+
+<tr>
+<td>Feb 19, 2026</td>
+<td>231</td>
+<td>₹41,600</td>
+<td>₹910</td>
+<td>₹40,690</td>
+</tr>
+
+<tr>
+<td>Feb 18, 2026</td>
+<td>218</td>
+<td>₹39,470</td>
+<td class="red">₹1,200</td>
+<td>₹38,270</td>
+</tr>
+
+</table>
+
+
+
+<div class="note-box">
+<p>// Phase 1: Dashboard, scheduled reports, basic analytics</p>
+<p>// Phase 2: Custom report builder, advanced insights</p>
+</div>
+</body>
+</html>

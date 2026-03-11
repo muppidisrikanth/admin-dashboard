@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Log</title>
+    <link rel="stylesheet" href="../pages/ActivityLog.css">
+</head>
+<body>
+    <h1>SCREEN: Activity Log</h1>
+<p class="subtext">Authentication & Role Management - MVP</p>
+
+<div class="filters">
+
+<div>
+<label>Filter: Admin User</label>
+<select>
+<option>All Users</option>
+<option>Rajesh Kumar</option>
+<option>Priya Sharma</option>
+<option>Amit Patel</option>
+</select>
+</div>
+
+<div>
+<label>Filter: Action Type</label>
+<select>
+<option>All Actions</option>
+<option>Created</option>
+<option>Updated</option>
+<option>Deleted</option>
+</select>
+</div>
+
+<div>
+<label>Filter: Date Range</label>
+<input type="date">
+</div>
+
+<div>
+<label>&nbsp;</label>
+<input type="date">
+</div>
+
+</div>
+
+
+<h3>Table: Activity Log</h3>
+
+<table class="activity-table">
+
+<thead>
+<tr>
+<th>Timestamp</th>
+<th>Admin User</th>
+<th>Role</th>
+<th>Action</th>
+<th>Entity Type</th>
+<th>Entity ID</th>
+<th>Details</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>2026-02-20 10:45:32</td>
+<td>Priya Sharma</td>
+<td>Operations Admin</td>
+<td>Reassigned Rider</td>
+<td>Order</td>
+<td>ORD-8473</td>
+<td>Changed from Rider #12 to Rider #15</td>
+</tr>
+
+<tr>
+<td>2026-02-20 10:32:18</td>
+<td>Amit Patel</td>
+<td>Finance Admin</td>
+<td>Issued Refund</td>
+<td>Order</td>
+<td>ORD-8401</td>
+<td>Full refund: ₹350 - Reason: Quality issue</td>
+</tr>
+
+<tr>
+<td>2026-02-20 10:15:05</td>
+<td>Rajesh Kumar</td>
+<td>Super Admin</td>
+<td>Created Admin User</td>
+<td>Admin</td>
+<td>ADM005</td>
+<td>New Support Admin: Vikram Singh</td>
+</tr>
+
+<tr>
+<td>2026-02-20 09:58:42</td>
+<td>Priya Sharma</td>
+<td>Operations Admin</td>
+<td>Cancelled Order</td>
+<td>Order</td>
+<td>ORD-8423</td>
+<td>Reason: Customer request before pickup</td>
+</tr>
+
+<tr>
+<td>2026-02-20 09:42:11</td>
+<td>Rajesh Kumar</td>
+<td>Super Admin</td>
+<td>Updated Settings</td>
+<td>System</td>
+<td>-</td>
+<td>Changed operating hours: Extended to 9 PM</td>
+</tr>
+
+</tbody>
+
+</table>
+
+
+<div class="pagination">
+
+<p>Showing 1-50 of 1,247 activities</p>
+
+<div class="page-buttons">
+
+<button>Previous</button>
+<button class="active-page">1</button>
+<button>2</button>
+<button>3</button>
+<button>Next</button>
+
+</div>
+
+</div>
+</body>
+</html>

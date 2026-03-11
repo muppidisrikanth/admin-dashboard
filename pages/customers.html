@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customers</title>
+    <link rel="stylesheet" href="../pages/customers.css">
+</head>
+<body>
+    <h1>SCREEN: Customer Directory</h1>
+<p class="subtext">Customer Management - MVP</p>
+
+<!-- Filters -->
+
+<div class="filters">
+
+<div class="filter-box">
+<label>Filter: Status</label>
+<select>
+<option>All Customers</option>
+<option>Active</option>
+<option>Flagged</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Customer Type</label>
+<select>
+<option>All Types</option>
+<option>B2C</option>
+<option>B2B</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Search: Name / Phone / Email</label>
+<input type="text" placeholder="Search...">
+</div>
+
+</div>
+
+
+<h3>Table: Customers</h3>
+
+<table class="customers-table">
+
+<thead>
+
+<tr>
+<th>Customer ID</th>
+<th>Name</th>
+<th>Phone</th>
+<th>Email</th>
+<th>Type</th>
+<th>Total Orders</th>
+<th>Total Spent</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+
+<tbody>
+
+<tr>
+<td>CUST-2341</td>
+<td>Rahul Verma</td>
+<td>+91 98765 43210</td>
+<td>rahul.v@example.com</td>
+<td>B2C</td>
+<td>34</td>
+<td>₹12,450</td>
+<td><span class="active">Active</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>CUST-2340</td>
+<td>Anita Desai</td>
+<td>+91 98123 45678</td>
+<td>anita.d@example.com</td>
+<td>B2C</td>
+<td>12</td>
+<td>₹4,280</td>
+<td><span class="active">Active</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>CUST-2339</td>
+<td>Suresh Menon</td>
+<td>+91 97654 32109</td>
+<td>suresh.m@example.com</td>
+<td>B2C</td>
+<td>8</td>
+<td>₹3,120</td>
+<td><span class="flagged">Flagged</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>CUST-2338</td>
+<td>TechCorp Pvt Ltd</td>
+<td>+91 80 1234 5678</td>
+<td>office@techcorp.com</td>
+<td>B2B</td>
+<td>156</td>
+<td>₹45,780</td>
+<td><span class="active">Active</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>CUST-2337</td>
+<td>Kavita Iyer</td>
+<td>+91 98234 56789</td>
+<td>kavita.i@example.com</td>
+<td>B2C</td>
+<td>3</td>
+<td>₹890</td>
+<td><span class="active">Active</span></td>
+<td><button>View</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+
+<!-- Pagination -->
+
+<div class="pagination">
+
+<p>Showing 1-50 of 2,341 customers</p>
+
+<div class="page-buttons">
+
+<button>Previous</button>
+<button class="active-page">1</button>
+<button>2</button>
+<button>3</button>
+<button>Next</button>
+
+</div>
+
+</div>
+
+
+<!-- Notes -->
+
+<div class="note-box">
+
+<p>// Phase 1: Customer segmentation, Retention views</p>
+<p>// Phase 2: Churn prediction, LTV modeling</p>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>refunds</title>
+    <link rel="stylesheet" href="./refunds.css">
+</head>
+<body>
+    <h1 class="page-title">Refund Management</h1>
+<p class="subtext">Financial Management - MVP</p>
+
+<div class="top-action">
+<button class="primary-btn">Issue New Refund</button>
+</div>
+
+
+<!-- Filters -->
+
+<div class="filters-row">
+
+<div class="filter-box">
+<label>Filter: Status</label>
+<select>
+<option>All Status</option>
+<option>Completed</option>
+<option>Pending Approval</option>
+<option>Processing</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Type</label>
+<select>
+<option>All Types</option>
+<option>Full</option>
+<option>Partial</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Date</label>
+<input type="date">
+</div>
+
+</div>
+
+
+<h3 class="section-title">Table: Refunds</h3>
+
+
+<table class="refund-table">
+
+<thead>
+<tr>
+<th>Refund ID</th>
+<th>Order ID</th>
+<th>Customer</th>
+<th>Type</th>
+<th>Amount</th>
+<th>Reason</th>
+<th>Status</th>
+<th>Date</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+
+<tbody>
+
+<tr>
+<td>REF-2341</td>
+<td>ORD-8401</td>
+<td>Rahul Verma</td>
+<td>Full</td>
+<td>₹350</td>
+<td>Quality issue</td>
+<td><span class="status-success">Completed</span></td>
+<td>2026-02-20 10:32</td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>REF-2340</td>
+<td>ORD-8385</td>
+<td>Priya Menon</td>
+<td>Partial</td>
+<td>₹150</td>
+<td>Late delivery</td>
+<td><span class="status-warning">Pending Approval</span></td>
+<td>2026-02-20 09:15</td>
+<td>
+<button class="approve">Approve</button>
+<button class="reject">Reject</button>
+</td>
+</tr>
+
+<tr>
+<td>REF-2339</td>
+<td>ORD-8356</td>
+<td>Deepak Singh</td>
+<td>Full</td>
+<td>₹420</td>
+<td>Damaged garment</td>
+<td><span class="status-processing">Processing</span></td>
+<td>2026-02-19 16:45</td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>REF-2338</td>
+<td>ORD-8298</td>
+<td>Anita Desai</td>
+<td>Partial</td>
+<td>₹80</td>
+<td>Missing item</td>
+<td><span class="status-success">Completed</span></td>
+<td>2026-02-18 14:20</td>
+<td><button>View</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+
+
+<!-- Issue Refund Form -->
+
+<div class="refund-form">
+
+<h3>Issue Refund</h3>
+
+<div class="form-grid">
+
+<div>
+<label>Order ID</label>
+<input type="text">
+</div>
+
+<div>
+<label>Refund Type</label>
+<select>
+<option>Full Refund</option>
+<option>Partial Refund</option>
+</select>
+</div>
+
+<div>
+<label>Amount</label>
+<input type="text">
+</div>
+
+<div>
+<label>Reason</label>
+<select>
+<option>Quality Issue</option>
+<option>Late Delivery</option>
+<option>Damaged Garment</option>
+</select>
+</div>
+
+</div>
+
+<div class="notes">
+<label>Additional Notes</label>
+<textarea rows="4"></textarea>
+</div>
+
+<div class="form-buttons">
+<button class="primary-btn">Issue Refund</button>
+<button class="cancel-btn">Cancel</button>
+</div>
+
+</div>
+</body>
+</html>

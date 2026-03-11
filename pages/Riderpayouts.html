@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Riderpayouts.css">
+</head>
+<body>
+   <h1 class="page-title">Rider Payouts</h1>
+<p class="subtext">Financial Management - MVP</p>
+
+
+<!-- Summary Cards -->
+
+<div class="payout-cards">
+
+<div class="payout-card">
+<p>Pending Payouts</p>
+<h2>₹12,340</h2>
+</div>
+
+<div class="payout-card">
+<p>Approved (This Week)</p>
+<h2>₹45,680</h2>
+</div>
+
+<div class="payout-card">
+<p>Paid (This Week)</p>
+<h2>₹38,920</h2>
+</div>
+
+<div class="payout-card">
+<p>Active Riders</p>
+<h2>32</h2>
+</div>
+
+</div>
+
+
+
+<!-- Filters -->
+
+<div class="filters-row">
+
+<div class="filter-box">
+<label>Filter: Status</label>
+<select>
+<option>All Status</option>
+<option>Pending Approval</option>
+<option>Approved</option>
+<option>Paid</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Period</label>
+<select>
+<option>This Week</option>
+<option>Last Week</option>
+<option>This Month</option>
+</select>
+</div>
+
+</div>
+
+
+
+<h3 class="section-title">Table: Rider Payouts</h3>
+
+
+<table class="payout-table">
+
+<thead>
+<tr>
+<th>Rider ID</th>
+<th>Rider Name</th>
+<th>Period</th>
+<th>Tasks Completed</th>
+<th>Total Earnings</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+
+<tbody>
+
+<tr>
+<td>RDR-015</td>
+<td>Vijay Kumar</td>
+<td>Feb 13–19, 2026</td>
+<td>67</td>
+<td>₹2,840</td>
+<td><span class="status-warning">Pending Approval</span></td>
+<td>
+<button class="approve">Approve</button>
+<button>View</button>
+</td>
+</tr>
+
+<tr>
+<td>RDR-014</td>
+<td>Ramesh Naik</td>
+<td>Feb 13–19, 2026</td>
+<td>82</td>
+<td>₹3,480</td>
+<td><span class="status-warning">Pending Approval</span></td>
+<td>
+<button class="approve">Approve</button>
+<button>View</button>
+</td>
+</tr>
+
+<tr>
+<td>RDR-013</td>
+<td>Sunil Reddy</td>
+<td>Feb 6–12, 2026</td>
+<td>74</td>
+<td>₹3,140</td>
+<td><span class="status-success">Paid</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>RDR-012</td>
+<td>Anil Sharma</td>
+<td>Feb 6–12, 2026</td>
+<td>45</td>
+<td>₹1,910</td>
+<td><span class="status-approved">Approved</span></td>
+<td><button class="mark-paid">Mark as Paid</button></td>
+</tr>
+
+<tr>
+<td>RDR-011</td>
+<td>Prakash Singh</td>
+<td>Feb 6–12, 2026</td>
+<td>58</td>
+<td>₹2,460</td>
+<td><span class="status-success">Paid</span></td>
+<td><button>View</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+
+
+<!-- Bulk Payout Section -->
+
+<div class="bulk-box">
+
+<h3>Bulk Payout Actions</h3>
+
+<p>Calculate Payouts for Period</p>
+
+<div class="bulk-filters">
+<input type="date">
+<input type="date">
+<button class="primary-btn">Calculate All Payouts</button>
+</div>
+
+<div class="bulk-buttons">
+<button class="approve">Approve All Pending</button>
+<button>Export Payout Report</button>
+</div>
+
+</div> 
+</body>
+</html>

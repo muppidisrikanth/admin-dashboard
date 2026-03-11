@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../pages/riders.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rider Directory</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Rider Directory</h2>
+<p class="subtitle">Logistics & Delivery Management - MVP</p>
+
+
+<!-- Filters -->
+
+<div class="filters">
+
+<div>
+<label>Status</label>
+<select>
+<option>All Status</option>
+<option>Active</option>
+<option>Offline</option>
+<option>On Break</option>
+</select>
+</div>
+
+<div>
+<label>Assigned Hub</label>
+<select>
+<option>All Hubs</option>
+<option>Hub #1</option>
+<option>Hub #2</option>
+</select>
+</div>
+
+<div class="search">
+<label>Search</label>
+<input type="text" placeholder="Name / Phone / Rider ID">
+</div>
+
+</div>
+
+
+<!-- Table -->
+
+<table>
+
+<thead>
+
+<tr>
+<th>Rider ID</th>
+<th>Name</th>
+<th>Phone</th>
+<th>Assigned Hub</th>
+<th>Status</th>
+<th>Active Tasks</th>
+<th>Today's Earnings</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+
+<tbody>
+
+<tr>
+<td>RDR-015</td>
+<td>Vijay Kumar</td>
+<td>+91 99876 54321</td>
+<td>Hub #1 - Koramangala</td>
+<td><span class="status active">Active</span></td>
+<td>3 (2 Pickup, 1 Delivery)</td>
+<td>₹420</td>
+<td><button class="view">View</button></td>
+</tr>
+
+<tr>
+<td>RDR-014</td>
+<td>Ramesh Naik</td>
+<td>+91 98234 56789</td>
+<td>Hub #1 - Koramangala</td>
+<td><span class="status active">Active</span></td>
+<td>5 (3 Pickup, 2 Delivery)</td>
+<td>₹680</td>
+<td><button class="view">View</button></td>
+</tr>
+
+<tr>
+<td>RDR-013</td>
+<td>Sunil Reddy</td>
+<td>+91 97123 45678</td>
+<td>Hub #2 - HSR Layout</td>
+<td><span class="status break">On Break</span></td>
+<td>0</td>
+<td>₹560</td>
+<td><button class="view">View</button></td>
+</tr>
+
+<tr>
+<td>RDR-012</td>
+<td>Anil Sharma</td>
+<td>+91 96543 21098</td>
+<td>Hub #2 - HSR Layout</td>
+<td><span class="status offline">Offline</span></td>
+<td>0</td>
+<td>₹0</td>
+<td><button class="view">View</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+
+</div>
+
+</body>
+</html>
+</body>
+</html>

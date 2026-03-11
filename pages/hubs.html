@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../pages/hubs.css">
+</head>
+<body>
+    <h1>SCREEN: Hub Directory</h1>
+<p class="subtext">Fulfillment (Hub) Management - MVP</p>
+
+<!-- Filters -->
+
+<div class="filters">
+
+<div class="filter-box">
+<label>Filter: Status</label>
+<select>
+<option>All Status</option>
+<option>Operational</option>
+<option>Closed</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>Filter: Load</label>
+<select>
+<option>All</option>
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+</select>
+</div>
+
+</div>
+
+
+<h3>Table: Hubs</h3>
+
+<table class="hubs-table">
+
+<thead>
+
+<tr>
+<th>Hub ID</th>
+<th>Hub Name</th>
+<th>Location</th>
+<th>Capacity</th>
+<th>Current Load</th>
+<th>Orders in Process</th>
+<th>Staff on Duty</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+
+<tbody>
+
+<tr>
+<td>HUB-01</td>
+<td>Hub #1 - Koramangala</td>
+<td>Koramangala, Bangalore</td>
+<td>200/day</td>
+<td>
+130 (65%)
+<div class="progress">
+<div class="progress-green" style="width:65%"></div>
+</div>
+</td>
+<td>45</td>
+<td>8</td>
+<td><span class="operational">Operational</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>HUB-02</td>
+<td>Hub #2 - HSR Layout</td>
+<td>HSR Layout, Bangalore</td>
+<td>150/day</td>
+<td>
+105 (70%)
+<div class="progress">
+<div class="progress-yellow" style="width:70%"></div>
+</div>
+</td>
+<td>32</td>
+<td>6</td>
+<td><span class="operational">Operational</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>HUB-03</td>
+<td>Hub #3 - Indiranagar</td>
+<td>Indiranagar, Bangalore</td>
+<td>180/day</td>
+<td>
+171 (95%)
+<div class="progress">
+<div class="progress-red" style="width:95%"></div>
+</div>
+</td>
+<td>58</td>
+<td>7</td>
+<td><span class="capacity">At Capacity</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>HUB-04</td>
+<td>Hub #4 - Whitefield</td>
+<td>Whitefield, Bangalore</td>
+<td>120/day</td>
+<td>
+48 (40%)
+<div class="progress">
+<div class="progress-green" style="width:40%"></div>
+</div>
+</td>
+<td>18</td>
+<td>5</td>
+<td><span class="operational">Operational</span></td>
+<td><button>View</button></td>
+</tr>
+
+<tr>
+<td>HUB-05</td>
+<td>Hub #5 - JP Nagar</td>
+<td>JP Nagar, Bangalore</td>
+<td>100/day</td>
+<td>
+0 (0%)
+<div class="progress">
+<div class="progress-gray" style="width:0%"></div>
+</div>
+</td>
+<td>0</td>
+<td>0</td>
+<td><span class="closed">Closed</span></td>
+<td><button>View</button></td>
+</tr>
+
+</tbody>
+
+</table>
+
+
+<div class="note-box">
+
+<p>// Phase 1: Equipment tracking, Staff performance, Multi-hub comparison</p>
+<p>// Phase 2: IoT integration, Predictive quality alerts</p>
+
+</div>
+</body>
+</html>

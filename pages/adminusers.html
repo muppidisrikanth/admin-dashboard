@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adminusers</title>
+    <link rel="stylesheet" href="../pages/adminusers.css">
+</head>
+<body>
+    <h1>SCREEN: Admin User Directory</h1>
+<p class="subtext">Authentication & Role Management - MVP</p>
+
+<div class="top-actions">
+<button class="primary-btn" onclick="openModal()">Create Admin User</button>
+</div>
+
+<div class="filters">
+
+<div>
+<label>Filter: Role</label>
+<select>
+<option>All Roles</option>
+<option>Super Admin</option>
+<option>Operations Admin</option>
+<option>Finance Admin</option>
+</select>
+</div>
+
+<div>
+<label>Filter: Status</label>
+<select>
+<option>All Status</option>
+<option>Active</option>
+<option>Inactive</option>
+</select>
+</div>
+
+<div>
+<label>Search: Name / Email</label>
+<input type="text" placeholder="Search...">
+</div>
+
+</div>
+
+
+<h3>Table: Admin Users</h3>
+
+<table class="table">
+
+<thead>
+<tr>
+<th>User ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Role</th>
+<th>Status</th>
+<th>Last Login</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>ADM001</td>
+<td>Rajesh Kumar</td>
+<td>rajesh.k@example.com</td>
+<td>Super Admin</td>
+<td><span class="active">Active</span></td>
+<td>2026-02-20 09:15</td>
+<td>
+<button>Edit</button>
+<button>Deactivate</button>
+</td>
+</tr>
+
+<tr>
+<td>ADM002</td>
+<td>Priya Sharma</td>
+<td>priya.s@example.com</td>
+<td>Operations Admin</td>
+<td><span class="active">Active</span></td>
+<td>2026-02-20 08:30</td>
+<td>
+<button>Edit</button>
+<button>Deactivate</button>
+</td>
+</tr>
+
+<tr>
+<td>ADM003</td>
+<td>Amit Patel</td>
+<td>amit.p@example.com</td>
+<td>Finance Admin</td>
+<td><span class="active">Active</span></td>
+<td>2026-02-19 18:45</td>
+<td>
+<button>Edit</button>
+<button>Deactivate</button>
+</td>
+</tr>
+
+<tr>
+<td>ADM004</td>
+<td>Sneha Reddy</td>
+<td>sneha.r@example.com</td>
+<td>Support Admin</td>
+<td><span class="inactive">Inactive</span></td>
+<td>2026-02-15 14:20</td>
+<td>
+<button>Edit</button>
+<button>Activate</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+
+
+<!-- MODAL -->
+
+<div id="adminModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Create/Edit Admin User</h2>
+
+<label>Full Name</label>
+<input type="text">
+
+<label>Email</label>
+<input type="email">
+
+<label>Phone</label>
+<input type="text">
+
+<label>Select Role</label>
+<select>
+<option>Super Admin</option>
+<option>Operations Admin</option>
+<option>Finance Admin</option>
+</select>
+
+<h4>Permissions</h4>
+
+<label><input type="checkbox"> View Orders</label>
+<label><input type="checkbox"> Edit Orders</label>
+<label><input type="checkbox"> Approve Refunds</label>
+
+<div class="modal-buttons">
+<button class="primary-btn">Save</button>
+<button onclick="closeModal()">Cancel</button>
+</div>
+
+</div>
+
+</div>
+<div class="admin-form-container">
+
+<h3>Modal: Create/Edit Admin User</h3>
+
+<div class="form-group">
+<label>Input: Full Name</label>
+<input type="text">
+</div>
+
+<div class="form-group">
+<label>Input: Email</label>
+<input type="email">
+</div>
+
+<div class="form-group">
+<label>Input: Phone</label>
+<input type="text">
+</div>
+
+<div class="form-group">
+<label>Select: Role</label>
+
+<select>
+<option>Super Admin</option>
+<option>Operations Admin</option>
+<option>Finance Admin</option>
+<option>Support Admin</option>
+</select>
+
+</div>
+
+
+<h4>Permissions (Basic):</h4>
+
+<div class="checkbox-group">
+
+<label>
+<input type="checkbox">
+View Orders
+</label>
+
+<label>
+<input type="checkbox">
+Edit Orders
+</label>
+
+<label>
+<input type="checkbox">
+Approve Refunds
+</label>
+
+</div>
+
+
+<div class="form-buttons">
+
+<button class="save-btn">Save</button>
+<button class="cancel-btn">Cancel</button>
+
+</div>
+
+</div>
+
+
+<div class="note-box">
+
+<p>// Phase 1: Granular permissions (e.g., refund caps), Authenticator app MFA, IP/device logging</p>
+
+<p>// Phase 2: Immutable audit logs, Advanced compliance controls</p>
+
+</div>
+</body>
+</html>
